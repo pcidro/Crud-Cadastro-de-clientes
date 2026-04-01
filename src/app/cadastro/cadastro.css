@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.form {
+  margin-top: 30px;
+}
+
+.item-content {
+  margin-top: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
+}
+.field {
+  flex: 1;
+}
