@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+.row {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.field {
+  width: 100%;
+}

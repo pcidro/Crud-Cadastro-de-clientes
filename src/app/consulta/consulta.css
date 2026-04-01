@@ -1,0 +1,19 @@
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.form-consulta {
+  margin-top: 30px;
+}
+
+.content-cadastro {
+  margin-top: 20px;
+}
